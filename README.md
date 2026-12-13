@@ -52,8 +52,3 @@ A selection of academic, personal and engineering projects spanning machine lear
 
 ---
 
-<p align="center">
-  <a href="https://wakatime.com/@8a642323-faad-4646-b7ab-67d41a83949a">
-    <img src="https://wakatime.com/badge/user/8a642323-faad-4646-b7ab-67d41a83949a.svg" alt="WakaTime">
-  </a>
-</p>
