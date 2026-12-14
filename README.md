@@ -26,8 +26,8 @@
 
 ## Technical Focus
 
-* **Speech Recogntion:** Automatic speech recognition (STT/ASR), text-to-speech (TTS), real-time audio processing, and conversational workflows.
-* **NLP & Generative AI:** Local open-source SLMs/LLMs, retrieval-augmented generation (RAG), vector databases (PostgreSQL), fine-tuning, NLG, and information extraction.
+* **Speech Recognition:** Automatic Speech Recognition (ASR/STT), NLP/NLG, text-to-speech (TTS), real-time audio processing, and conversational workflows.
+* **NLP & Generative AI:** Local open-source SLMs/LLMs, Retrieval-Augmented Generation (RAG), vector databases (PostgreSQL), fine-tuning and information extraction.
 * **Computer Vision & Scientific Imaging:** Object detection, instance segmentation, feature localisation, and quantitative image analysis.
 * **Production AI & MLOps Foundations:** Reproducible experimentation, model traceability and auditability, real-time inference optimisation, and production-ready data pipelines.
 * **Systems Programming:** Rust, low-level performance tuning, and high-throughput data processing.
