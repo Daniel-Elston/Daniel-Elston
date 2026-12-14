@@ -33,6 +33,12 @@
 * **Systems Programming:** Rust, low-level performance tuning for high-throughput data processing.
 ---
 
+## Certifications and Professional Development
+- Building RAG Agents with LLMs [https://learn.nvidia.com/certificates?id=wdPfK0IBS1qHbZQvdHAE5A]
+
+
+---
+
 ## Selected Projects
 
 A selection of academic, personal and engineering projects spanning machine learning, AI and software engineering.
