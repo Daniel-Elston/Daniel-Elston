@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  Senior AI Engineer with 6+ years of industrial R&D experience owning end-to-end speech, language, and computer vision systems, from research prototypes to auditable, production-ready pipelines. 
+  **Senior AI Engineer** with **6+ years** of industrial R&D experience owning end-to-end speech, language, and computer vision systems, from research prototypes to auditable, production-ready pipelines. 
   <br>
-  Strong Python background, with growing interests in Rust and systems engineering.
+  Strong **Python** background, with growing interests in **Rust** and systems engineering.
 </p>
 
 <p align="center">
