@@ -34,7 +34,7 @@
 ---
 
 ## Certifications and Professional Development
-- Building RAG Agents with LLMs [https://learn.nvidia.com/certificates?id=wdPfK0IBS1qHbZQvdHAE5A]
+- Building RAG Agents with LLMs [Certification](https://learn.nvidia.com/certificates?id=wdPfK0IBS1qHbZQvdHAE5A)
 
 
 ---
@@ -43,7 +43,7 @@
 
 A selection of academic, personal and engineering projects spanning machine learning, AI and software engineering.
 
-- **CERN, Large Hadron Collider Particle Beam Detection:** Collaborated on a particle beam detection project for CERN, earning a commendation. [Repository](https://github.com/Daniel-Elston/LHC-Particle-Beam-Detection-for-CERN)
+- **CERN, Large Hadron Collider Particle Beam Detection:** Collaborated on a particle beam detection project for CERN, earning a commendation. [Academic Paper](https://github.com/Daniel-Elston/LHC-Particle-Beam-Detection-for-CERN)
 - **Machine Learning & Dynamic Pricing:** Developed an ML-based dynamic pricing solution for a major automotive parts distributor as part of my MSc dissertation.
 - **Additional Engineering Projects:** Explore my repositories for projects involving deep learning, computer vision, NLP, GenAI and data engineering.
 
