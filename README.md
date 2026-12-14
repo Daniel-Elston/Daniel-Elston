@@ -9,8 +9,7 @@
 </p>
 
 <p align="center">
-  Senior AI Engineer with 5+ years of industrial experience developing
-  machine learning, deep learning and AI solutions.
+  Senior AI Engineer with 6+ years of industrial R&D experience owning end-to-end speech, language, and computer vision systems, from research prototypes to auditable, production-ready pipelines. 
   <br>
   Strong Python background, with growing interests in Rust and systems engineering.
 </p>
@@ -25,14 +24,13 @@
 
 ---
 
-## Technical Interests
+## Technical Focus
 
-- **Machine Learning & Deep Learning:** Model development, experimentation, evaluation and optimisation.
-- **Computer Vision:** Image processing, object detection, segmentation and localisation.
-- **NLP & Generative AI:** LLMs, speech recognition, information extraction and retrieval-augmented generation.
-- **AI Engineering:** Model deployment, inference optimisation, data pipelines and production-oriented ML systems.
-- **Systems Engineering:** Exploring Rust, performance optimisation and efficient data processing.
-
+* **Speech Recogntion:** Automatic speech recognition (STT/ASR), text-to-speech (TTS), real-time audio processing, and conversational workflows.
+* **NLP & Generative AI:** Local open-source SLMs/LLMs, retrieval-augmented generation (RAG), vector databases (PostgreSQL), fine-tuning, NLG, and information extraction.
+* **Computer Vision & Scientific Imaging:** Object detection, instance segmentation, feature localisation, and quantitative image analysis.
+* **Production AI & MLOps Foundations:** Reproducible experimentation, model traceability and auditability, real-time inference optimisation, and production-ready data pipelines.
+* **Systems Programming:** Rust, low-level performance tuning, and high-throughput data processing.
 ---
 
 ## Selected Projects
