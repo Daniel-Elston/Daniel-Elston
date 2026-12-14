@@ -52,8 +52,8 @@ A selection of academic, personal and engineering projects spanning machine lear
 
 ## Education
 
-- **MSc Data Science & Artificial Intelligence** — Queen Mary University of London.
-- **BSc Physics** — University of Bristol.
+- **MSc Data Science & Artificial Intelligence** - Queen Mary University of London.
+- **BSc Physics** - University of Bristol.
 
 ---
 
